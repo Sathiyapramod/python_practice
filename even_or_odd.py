@@ -1,4 +1,4 @@
-# write a python function to find whether the given input parameter is even or odd
+write a python function to find whether the given input parameter is even or odd
 
 
 def even_or_odd(n):
